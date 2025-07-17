@@ -4,7 +4,7 @@
 
 These responses tend to be when when updating sensors or when sending announcements to multiple devices in quick succession.
 
-Some of these responses are genuine rate limiting issues which we are working to handle through a retry mechanism but some appear to more like a temporary ban on making that call.   We are investigating.
+Some of these responses are genuine rate limiting issues which should now be handled by retry mechanism but some appear to more like a temporary ban on making that call.   We are investigating.
 
 ## Sensors not updating
 
