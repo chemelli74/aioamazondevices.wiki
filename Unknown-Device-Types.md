@@ -7,6 +7,6 @@ Please open an issue [here](https://github.com/chemelli74/aioamazondevices/issue
 * model
 * generation
 * whether entities are available in Home Assistant
-* whether entities work in Home Assistant
+* whether notify speak/announce work in Home Assistant
 
 Current device list: DEVICE_TYPE_TO_MODEL from [const.py](https://github.com/chemelli74/aioamazondevices/blob/main/src/aioamazondevices/const.py)
