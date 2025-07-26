@@ -8,6 +8,7 @@ Please open an issue [here](https://github.com/chemelli74/aioamazondevices/issue
 * generation
 * whether entities are available in Home Assistant
 * whether notify speak/announce work in Home Assistant
+* whether speak/announce work in Alexa Mobile App
 
 1. Note: _One device per issue_
 1. Note: _Subject of the issue in the form of_ `<brand><type> - Unknown device <code>`
