@@ -6,6 +6,10 @@ These responses tend to be when when updating sensors or when sending announceme
 
 Some of these responses are genuine rate limiting issues which should now be handled by retry mechanism but some appear to more like a temporary ban on making that call.   We are investigating.
 
+## Sensors not available
+
+You may see `Sensors data not available [/api/phoenix error 'Miscellaneous Persistent Warning'], skipping` and have no sensor available.   This is down to Amazon removing this method of accessing sensor data.   Work is ongoing to try and re-implement this in a different way.
+
 ## Sensors not updating
 
 The sensor data is showing what is returned by Amazon at the point of query.  If you are seeing sensors not updating when you expect to it would be useful to create an Alexa routine that triggers when the sensor in question changes to prove that it is actually updating in Alexa.
