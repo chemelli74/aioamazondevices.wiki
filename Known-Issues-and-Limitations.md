@@ -18,27 +18,6 @@ Feedback on sensors that are updating in Alexa routines but not through this lib
 
 # Limitations
 
-## Country Details
-
-There are a number of factors here but currently this seems to work only if everything is aligned.
-If you use a browser where you are already signed into Amazon (standard website) and navigate to https://alexa.amazon.com/api/users/me (replace `.com` with regional domain eg. .co.uk)
-
-In there you will find 
-* `countryOfResidence` (top)
-* `marketPlaceDomainName` bottom
-
-If these don't all tie together with the country selected there are likely to be issues where either you are unable to sign in or you are unable to send announcements.
-
-To adjust either option you need to go https://www.amazon.com/hz/mycd/preferences/myx#/home/settings/payment (replace `.com` with regional domain eg. co.uk).   If you go to the wrong domain there will be a message telling you that your content and devices are managed by another domain so retry using the stated domain.
-
-When you get to the right domain you will be able to navigate to the preferences tab and see a `Country/Region Settings` option you can expand.
-
-The top option with the button changes `Country/Region Settings`
-
-Below that it will tell you where your devices are linked to with a link to change it (this adjusts `marketPlaceDomainName`)
-
-It would appear these need to be in sync (eg. GB and amazon.co.uk, IT and amazon.it)
-
 ## Device Registration
 
 There are potentially issues if the Alexa device is not registered to the specified user.   If you have issues check in the Alexa app that the devices are registered to the same user you are using to login.
