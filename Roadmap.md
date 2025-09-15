@@ -2,15 +2,16 @@
 The development roadmap includes the following items
 ## Current Focus
 
-* Stabilizing library for all countries
+* Re-introduction of sensors via GraphQL
+* Sensor stability
 
 ## WIP
 
-* Re-introduction of sensors via graphQL
-* Sensor stability
+* Introduce timers/schedules/alarms
+* Bundle sequence requests into fewer calls (avoid timing and rate limiting issues when performing multiple actions)
 
 ## Next Steps
 
-* Introduce timers/schedules/alarms
-* Introduce real time websocket updates (media player control)
+* Introduce real time WebSocket updates (media player control)
+* Look at whether it is possible to obtain the camera motion sensor data from Echo Show devices
 * Introduce control for Bluetooth connected devices
