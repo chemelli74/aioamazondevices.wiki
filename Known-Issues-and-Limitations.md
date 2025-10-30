@@ -1,14 +1,8 @@
 # Known Issues
 
-## HTTP 429 (Too Many Request) Errors
+## Too many requests for path ['xxx']
 
-These responses tend to be when when updating sensors or when sending announcements to multiple devices in quick succession.
-
-Some of these responses are genuine rate limiting issues which should now be handled by retry mechanism but some appear to more like a temporary ban on making that call.   We are investigating.
-
-## Sensors not available
-
-You may see `Sensors data not available [/api/phoenix error 'Miscellaneous Persistent Warning'], skipping` and have no sensor available.   This is down to Amazon removing this method of accessing sensor data.   Work is ongoing to try and re-implement this in a different way.
+Rate limiting has been introduced that means that we are unable to get sensor data.   We are working to try and find a balance but this may result in sensors becoming unavailable due to this.   If you do not need sensor data (including DND) then you can disable polling on the integration which will largely avoid these issues.
 
 ## Sensors not updating
 
@@ -17,10 +11,6 @@ The sensor data is showing what is returned by Amazon at the point of query.  If
 Feedback on sensors that are updating in Alexa routines but not through this library would be appreciated.
 
 # Limitations
-
-## Device Registration
-
-There are potentially issues if the Alexa device is not registered to the specified user.   If you have issues check in the Alexa app that the devices are registered to the same user you are using to login.
 
 ## Other devices
 
