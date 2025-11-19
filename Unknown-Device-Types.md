@@ -7,10 +7,20 @@ Please open an issue [here](https://github.com/chemelli74/aioamazondevices/issue
 * model
 * generation
 * whether entities are available in Home Assistant
-* whether notify speak/announce work in Home Assistant
+* whether notify speak/announce work in Home Assistant (#)
 * whether speak/announce work in Alexa Mobile App
 
 1. Note: _One device per issue_
 1. Note: _Subject of the issue in the form of_ `<brand><type> - Unknown device <code>`
+
+(#) for testing the simplest way is to go to developer tools section and actions tab.   In there paste the following
+```yaml
+action: notify.send_message
+target:
+  entity_id: notify.study_dot_speak
+data:
+  message: Test
+```
+and then switch back to visual mode and change the entity to the speak one created for the unknown device and perform the action.   Now change the entity to the announce one created for the unknown device and repeat.   If you get test output from both calls then this is working
 
 Current device list: DEVICE_TYPE_TO_MODEL from [const.py](https://github.com/chemelli74/aioamazondevices/blob/main/src/aioamazondevices/const.py)
