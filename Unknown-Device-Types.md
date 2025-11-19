@@ -13,6 +13,7 @@ Please open an issue [here](https://github.com/chemelli74/aioamazondevices/issue
 1. Note: _One device per issue_
 1. Note: _Subject of the issue in the form of_ `<brand><type> - Unknown device <code>`
 
+### Testing
 (#) for testing the simplest way is to go to developer tools section and actions tab.   In there paste the following
 ```yaml
 action: notify.send_message
