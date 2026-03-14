@@ -4,6 +4,8 @@ Library logs a warning if an unknown device type is linked to your Amazon accoun
 
 There are some changes in how models are identified in Home Assistant 2026.3+.   Please update to 2026.3 before reporting
 
+# Logging Issue
+
 Please open an issue [here](https://github.com/chemelli74/aioamazondevices/issues) and provide the following information:
 
 * device type ( Speaker / TV / Headphone, etc. )
