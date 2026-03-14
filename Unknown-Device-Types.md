@@ -1,5 +1,9 @@
 Library logs a warning if an unknown device type is linked to your Amazon account.
 
+# Changes in 2026.3
+
+There are some changes in how models are identified in Home Assistant 2026.3+.   Please update to 2026.3 before reporting
+
 Please open an issue [here](https://github.com/chemelli74/aioamazondevices/issues) and provide the following information:
 
 * device type ( Speaker / TV / Headphone, etc. )
@@ -24,4 +28,3 @@ data:
 ```
 and then switch back to visual mode and change the entity to the speak one created for the unknown device and perform the action.   Now change the entity to the announce one created for the unknown device and repeat.   If you get test output from both calls then this is working
 
-Current device list: DEVICE_TYPE_TO_MODEL from [const.py](https://github.com/chemelli74/aioamazondevices/blob/main/src/aioamazondevices/const.py)
