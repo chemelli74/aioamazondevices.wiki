@@ -2,13 +2,11 @@
 The development roadmap includes the following items
 ## Current Focus
 
-* Sensor stability
+* Introduce real time WebSocket updates (media player control)
 
 ## WIP
 
 * Bundle sequence requests into fewer calls (avoid timing and rate limiting issues when performing multiple actions)
-* Reworking the project structure to ease maintenance and development and allow new features
-* Introduce real time WebSocket updates (media player control)
 
 ## Next Steps
 
