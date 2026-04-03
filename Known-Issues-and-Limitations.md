@@ -1,10 +1,5 @@
 # Known Issues
 
-## Authentication issues in Asia Region
-
-It appears that Japan and Australia do not use the same global login as elsewhere (this appears to be a recent change in Australia).
-This is preventing authentication.
-
 ## Too many requests for path ['xxx']
 
 Rate limiting has been introduced that means that we are unable to get sensor data.   We are working to try and find a balance but this may result in sensors becoming unavailable due to this.   If you do not need sensor data (including DND) then you can disable polling on the integration which will largely avoid these issues.
