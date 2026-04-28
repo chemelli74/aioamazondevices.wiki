@@ -6,12 +6,11 @@ The development roadmap includes the following items
 
 ## WIP
 
-* Media Updates
+* Look at `last called` device
 
 ## Next Steps
 
 * Look at whether it is possible to obtain the camera motion sensor data from Echo Show devices
 * Introduce control for Bluetooth connected devices
-* Look at `last called` device
 * Consider actionable notifications
 * Look at list synchronisation
