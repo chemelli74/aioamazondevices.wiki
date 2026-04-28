@@ -6,7 +6,7 @@ The development roadmap includes the following items
 
 ## WIP
 
-* Bundle sequence requests into fewer calls (avoid timing and rate limiting issues when performing multiple actions)
+* Media Updates
 
 ## Next Steps
 
@@ -14,3 +14,4 @@ The development roadmap includes the following items
 * Introduce control for Bluetooth connected devices
 * Look at `last called` device
 * Consider actionable notifications
+* Look at list synchronisation
