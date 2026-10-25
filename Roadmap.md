@@ -2,13 +2,13 @@
 The development roadmap includes the following items
 ## Current Focus
 
-* Update DND and timer/alarm/reminders using push events rather than polling
+* Add support for Amazon Glow
+* smart home push events
 
 ## WIP
 
-* Add support for Amazon Glow
 * Add support for Amazon Thermostat
-* Look at additional smart home push events
+* update timer/alarm/reminders using push events rather than polling
 
 ## Next Steps
 
