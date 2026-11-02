@@ -1,8 +1,8 @@
 # 2026.11
 
 * #1249 - -280C temperature calibration
-* #1250 - Comms endpoint failures
-* #1252 - AVS to use yarl
+* ~~#1250 - Comms endpoint failures~~
+* ~~#1252 - AVS to use yarl~~
 * #1238 - ToDo list debounce ❓ 
 * #1156 - Follow `nextToken` in todo lists (needs some work)
 
