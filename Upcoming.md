@@ -1,6 +1,6 @@
 # 2026.11
 
-* #1249 - -280C temperature calibration
+* ~~#1249 - -280C temperature calibration~~
 * ~~#1250 - Comms endpoint failures~~
 * ~~#1252 - AVS to use yarl~~
 * #1238 - ToDo list debounce ❓ 
@@ -20,7 +20,7 @@
 * #1104 - Push notifications
 * #1232 - Friendly names in supported modes
 * #783 - Use different volume endpoint
-* Amazon Plug support (I have asked user for details)
+* #1263 - Amazon Plug support (Need to confirm UK model)
 
 #Remaining
 
