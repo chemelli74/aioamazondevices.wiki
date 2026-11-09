@@ -8,7 +8,7 @@
 * #1245 - login tests
 
 # 2026.12
-* #1238 - ToDo list debounce ❓ 
+* #1238 - ToDo list debounce
 * #1156 - Follow `nextToken` in todo lists (needs some work)
 * #1040 - Thermostat
 * #1104 - Push notifications
