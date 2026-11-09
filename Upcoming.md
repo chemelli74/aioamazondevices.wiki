@@ -1,11 +1,3 @@
-# 2026.11
-
-* ~~#1249 - -280C temperature calibration~~
-* ~~#1250 - Comms endpoint failures~~
-* ~~#1252 - AVS to use yarl~~
-* #1238 - ToDo list debounce ❓ 
-* #1156 - Follow `nextToken` in todo lists (needs some work)
-
 # Tests
 
 * #1239 - Media tests
@@ -16,6 +8,8 @@
 * #1245 - login tests
 
 # 2026.12
+* #1238 - ToDo list debounce ❓ 
+* #1156 - Follow `nextToken` in todo lists (needs some work)
 * #1040 - Thermostat
 * #1104 - Push notifications
 * #1232 - Friendly names in supported modes
