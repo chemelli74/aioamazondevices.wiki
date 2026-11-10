@@ -1,12 +1,3 @@
-# Tests
-
-* [#1239](https://github.com/chemelli74/aioamazondevices/pull/1239) - Media tests
-* [#1240](https://github.com/chemelli74/aioamazondevices/pull/1240) - Notification tests
-* [#1241](https://github.com/chemelli74/aioamazondevices/pull/1241) - Sequence tests
-* [#1242](https://github.com/chemelli74/aioamazondevices/pull/1242) - http/2 tests
-* [#1244](https://github.com/chemelli74/aioamazondevices/pull/1244) - dnd, todo and history tests
-* [#1245](https://github.com/chemelli74/aioamazondevices/pull/1245) - login tests
-
 # 2026.12
 * [#1238](https://github.com/chemelli74/aioamazondevices/pull/1238) - ToDo list debounce
 * [#1156](https://github.com/chemelli74/aioamazondevices/pull/1156) - Follow `nextToken` in todo lists (needs some work)
