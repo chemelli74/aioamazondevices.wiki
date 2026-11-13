@@ -3,7 +3,7 @@
 * [#1156](https://github.com/chemelli74/aioamazondevices/pull/1156) - Follow `nextToken` in todo lists (needs some work)
 * [#1040](https://github.com/chemelli74/aioamazondevices/pull/1040) - Thermostat
 * [#1104](https://github.com/chemelli74/aioamazondevices/pull/1104) - Push notifications
-* [#1232](https://github.com/chemelli74/aioamazondevices/pull/1232) - Friendly names in supported modes
+* ~~[#1232](https://github.com/chemelli74/aioamazondevices/pull/1232) - Friendly names in supported modes~~
 * [#783](https://github.com/chemelli74/aioamazondevices/pull/783) - Use different volume endpoint
 * [#1263](https://github.com/chemelli74/aioamazondevices/pull/1263) - Amazon Plug support (Need to confirm UK model)
 
