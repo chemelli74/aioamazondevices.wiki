@@ -1,13 +1,24 @@
-# 2026.12
+# Fixes
+* [#1306](https://github.com/chemelli74/aioamazondevices/pull/1306) - Don't send sequences to unknown devices
+* [#1348](https://github.com/chemelli74/aioamazondevices/pull/1348) - `name` redaction
+* [#1320](https://github.com/chemelli74/aioamazondevices/pull/1320) - Online devices count
+
+# 2027.1
 * [#1238](https://github.com/chemelli74/aioamazondevices/pull/1238) - ToDo list debounce
 * [#1156](https://github.com/chemelli74/aioamazondevices/pull/1156) - Follow `nextToken` in todo lists (needs some work)
-* [#1040](https://github.com/chemelli74/aioamazondevices/pull/1040) - Thermostat
-* [#1104](https://github.com/chemelli74/aioamazondevices/pull/1104) - Push notifications
-* ~~[#1232](https://github.com/chemelli74/aioamazondevices/pull/1232) - Friendly names in supported modes~~
 * [#783](https://github.com/chemelli74/aioamazondevices/pull/783) - Use different volume endpoint
-* [#1263](https://github.com/chemelli74/aioamazondevices/pull/1263) - Amazon Plug support (Need to confirm UK model)
+* [#1310](https://github.com/chemelli74/aioamazondevices/pull/1310) - Notes on todo list
 
 #Remaining
+
+## Comms endpoints
+Logging and availability of sensors
+
+## Timer Lists
+Look at new timer lists added in 2026.12 to allow us to show all timers not just the next one
+
+## RTC Session support
+[#1297](https://github.com/chemelli74/aioamazondevices/pull/1297)
 
 ## Voice History
 There are two distinct issues here.
