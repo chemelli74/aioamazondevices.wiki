@@ -17,6 +17,9 @@ Logging and availability of sensors
 ## Timer Lists
 Look at new timer lists added in 2026.12 to allow us to show all timers not just the next one
 
+## Notification controls
+[#1287](https://github.com/chemelli74/aioamazondevices/pull/1287) - ability to create / delete / amend notifications.   PR is just alarms but could be useful for timers (particularly with timer lists) and reminders too
+
 ## RTC Session support
 [#1297](https://github.com/chemelli74/aioamazondevices/pull/1297)
 
