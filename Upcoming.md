@@ -10,14 +10,12 @@
 * [#1156](https://github.com/chemelli74/aioamazondevices/pull/1156) - Follow `nextToken` in todo lists (needs some work)
 * [#783](https://github.com/chemelli74/aioamazondevices/pull/783) - Use different volume endpoint
 * [#1310](https://github.com/chemelli74/aioamazondevices/pull/1310) - Notes on todo list
+* [#1373](https://github.com/chemelli74/aioamazondevices/pull/1373) - Multiple Timers
 
 #Remaining
 
 ## Comms endpoints
 Logging and availability of sensors
-
-## Timer Lists
-Look at new timer lists added in 2026.12 to allow us to show all timers not just the next one
 
 ## Notification controls
 [#1287](https://github.com/chemelli74/aioamazondevices/pull/1287) - ability to create / delete / amend notifications.   PR is just alarms but could be useful for timers (particularly with timer lists) and reminders too
