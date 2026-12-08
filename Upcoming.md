@@ -4,6 +4,8 @@
 * [#1320](https://github.com/chemelli74/aioamazondevices/pull/1320) - Online devices count
 
 # 2027.1
+* [#1361](https://github.com/chemelli74/aioamazondevices/pull/1361) - Media Sessions
+* [#1368](https://github.com/chemelli74/aioamazondevices/pull/1368) - Shuffle
 * [#1238](https://github.com/chemelli74/aioamazondevices/pull/1238) - ToDo list debounce
 * [#1156](https://github.com/chemelli74/aioamazondevices/pull/1156) - Follow `nextToken` in todo lists (needs some work)
 * [#783](https://github.com/chemelli74/aioamazondevices/pull/783) - Use different volume endpoint
@@ -28,9 +30,6 @@ There are two distinct issues here.
 - Non Amazon devices appear not to return `DeviceInfo` meaning they ignored
 - history is not there when we call (suggests up to an 8s delay)
 [#1021](https://github.com/chemelli74/aioamazondevices/pull/1021) and [issues/1211](https://github.com/chemelli74/aioamazondevices/issues/1211) apply (PR needs some work I think as it tries to address both)
-
-## Media Sessions
-Currently we have issues with media playback and groups.
 
 ## Login by Code
 As suggested by Audible integration developer we probably want to look at the auth by code method they are using to bypass Amazon making changes going forward
