@@ -1,7 +1,7 @@
 # Fixes
 * [#1306](https://github.com/chemelli74/aioamazondevices/pull/1306) - Don't send sequences to unknown devices
 * ~~[#1348](https://github.com/chemelli74/aioamazondevices/pull/1348) - `name` redaction~~
-* [#1320](https://github.com/chemelli74/aioamazondevices/pull/1320) - Online devices count
+* ~~[#1320](https://github.com/chemelli74/aioamazondevices/pull/1320) - Online devices count~~
 
 # 2027.1
 * [#1361](https://github.com/chemelli74/aioamazondevices/pull/1361) - Media Sessions
