@@ -10,7 +10,7 @@
 * [#1156](https://github.com/chemelli74/aioamazondevices/pull/1156) - Follow `nextToken` in todo lists (needs some work)
 * [#783](https://github.com/chemelli74/aioamazondevices/pull/783) or [#1401](https://github.com/chemelli74/aioamazondevices/pull/1401) - Volume changes
 * [#1310](https://github.com/chemelli74/aioamazondevices/pull/1310) - Notes on todo list
-* [#1373](https://github.com/chemelli74/aioamazondevices/pull/1373) - Multiple Timers
+* [#1373](https://github.com/chemelli74/aioamazondevices/pull/1373) and [#1399](https://github.com/chemelli74/aioamazondevices/pull/1399)- Multiple Timers & Control
 
 #Remaining
 
