@@ -31,6 +31,7 @@ There are two distinct issues here.
 
 ## Login by Code
 As suggested by Audible integration developer we probably want to look at the auth by code method they are using to bypass Amazon making changes going forward
+[1413](https://github.com/chemelli74/aioamazondevices/pull/1413)
 
 ## Little bits
 * FireTV sequences ([#734](https://github.com/chemelli74/aioamazondevices/pull/734)) - bespoke actions in HA?
