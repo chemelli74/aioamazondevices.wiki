@@ -1,5 +1,5 @@
 # Fixes
-* [#1306](https://github.com/chemelli74/aioamazondevices/pull/1306) - Don't send sequences to unknown devices
+* ~~[#1306](https://github.com/chemelli74/aioamazondevices/pull/1306) - Don't send sequences to unknown devices~~
 * ~~[#1348](https://github.com/chemelli74/aioamazondevices/pull/1348) - `name` redaction~~
 * ~~[#1320](https://github.com/chemelli74/aioamazondevices/pull/1320) - Online devices count~~
 
@@ -8,7 +8,7 @@
 * [#1368](https://github.com/chemelli74/aioamazondevices/pull/1368) - Shuffle
 * [#1238](https://github.com/chemelli74/aioamazondevices/pull/1238) - ToDo list debounce
 * [#1156](https://github.com/chemelli74/aioamazondevices/pull/1156) - Follow `nextToken` in todo lists (needs some work)
-* [#783](https://github.com/chemelli74/aioamazondevices/pull/783) - Use different volume endpoint
+* [#783](https://github.com/chemelli74/aioamazondevices/pull/783) or [#1401](https://github.com/chemelli74/aioamazondevices/pull/1401) - Volume changes
 * [#1310](https://github.com/chemelli74/aioamazondevices/pull/1310) - Notes on todo list
 * [#1373](https://github.com/chemelli74/aioamazondevices/pull/1373) - Multiple Timers
 
